@@ -29,3 +29,21 @@
 * Parameters
 * Axes limits
 * Last update appears to have been in 2005
+
+
+### Feature List for PyPLANE
+#### Priorities
+* Equation parser
+* System solver:
+    * For phase plane vector field
+    * For phase space trajectories, given initial conditions
+* Nullcline evaluator
+* Fixed point classifier
+* GUI:
+    * Equation system and parameter input
+    * Phase space plots
+    * Configuration options
+* Gallery of staple demonstration examples (e.g., preconfigured systems showing harmonic motion, Hopf bifurcations, chaos, etc.)
+
+#### Desirables
+* Formatting of input equations (think Geogebra)
