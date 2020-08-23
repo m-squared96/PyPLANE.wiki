@@ -130,4 +130,4 @@ To build PyPLANE on Microsoft Windows, Python (Version 3.6 or above) must first 
 4. Open the command prompt or Powershell, in the PyPLANE project directory.
 5. Build the .exe file using `pyinstaller.exe --onefile --noconsole --hidden-import pkg_resources.py2_warn .\run.py`.
 
-This procedure should result in the creation the file `dis\run.exe` in the project folder. This file can be renamed (idealy to `PyPLANE_{version}.exe`) and run on any Windows machine.
+This procedure should result in the creation the file `dist\run.exe` in the project folder. This file can be renamed (idealy to `PyPLANE_{version}.exe`) and run on any Windows machine.
