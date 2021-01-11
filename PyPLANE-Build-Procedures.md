@@ -114,6 +114,7 @@ In the snippet of YAML above, we define the app as `pyplane`, which is the comma
 The github repository [WalJT/PyPLANE_snap_builder](https://www.github.com/WalJT/PyPLANE_snap_builder) contains a similar `snapcraft.yaml` file. This repo is linked to snapcraft, and used to trigger automated builds of the `dev` branch, which are automagically released to the `edge` channel.
 
 ## Windows (PyInstaller)
+__*Deprecated*__
 
 To build PyPLANE on Microsoft Windows, Python (Version 3.6 or above) must first be installed.
 
