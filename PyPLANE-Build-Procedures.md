@@ -19,7 +19,9 @@ NOTE: A Python environment is **not** required to build a snap of PyPLANE. Snapc
 3. Run `snapcraft` in this directory.
 
 This should launch a VM, then begin installing dependencies and building the package. The resulting snap package will have a file name like `pyplane_{version}_amd64.snap`, and can be installed using the following command.
- - `snap install /path/to/pyplane_{version}_amd64.snap --dangerous`
+```bash
+snap install /path/to/pyplane_{version}_amd64.snap --dangerous
+```
 
 ## Windows (PyInstaller)
 __*Depricated:*__ PyInstaller does not support python versions above 3.7, and this procedure will be replaced soon
